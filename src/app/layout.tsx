@@ -1,36 +1,33 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Inter } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const inter = Inter({
+  variable: "--font-inter",
   subsets: ["latin"],
 });
 
 export const metadata: Metadata = {
   title: {
-    default: "Alex Morgan — Creative Developer",
-    template: "%s — Alex Morgan",
+    default: "Anees Ur Rehman — Full Stack Software Engineer",
+    template: "%s — Anees Ur Rehman",
   },
   description:
-    "Independent creative developer and product designer creating thoughtful digital experiences for ambitious teams.",
+    "Portfolio of Anees Ur Rehman, a Full Stack Engineer building scalable SaaS, web, mobile, and cloud-native applications.",
   keywords: [
-    "creative developer",
-    "product designer",
-    "web developer",
+    "full stack engineer",
+    "Next.js developer",
+    "React Native developer",
+    "Node.js developer",
+    "NestJS developer",
     "portfolio",
-    "Next.js",
+    "Anees Ur Rehman",
   ],
-  authors: [{ name: "Alex Morgan" }],
+  authors: [{ name: "Anees Ur Rehman" }],
   openGraph: {
-    title: "Alex Morgan — Creative Developer",
+    title: "Anees Ur Rehman — Full Stack Software Engineer",
     description:
-      "Thoughtful digital products that feel simple, fast, and unmistakably human.",
+      "Five years of experience building scalable SaaS, web, mobile, and cloud-native products.",
     type: "website",
   },
 };
@@ -41,10 +38,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
+    <html lang="en" className={`${inter.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );
